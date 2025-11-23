@@ -1,0 +1,6 @@
+__pycache__/
+.idea/
+*.pdf
+*.pkl
+UpdatedResumeDataSet.csv
+temp_uploads/
